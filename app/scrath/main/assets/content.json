@@ -1,0 +1,1107 @@
+{
+"manual": {
+"title": "Manual de Discipulado",
+"pages": 267,
+"groups": [
+{
+"title": "Ganar",
+"color": "#F2C400",
+"items": [
+{
+"title": "Semana 1",
+"start": 1,
+"end": 10,
+"week": 1
+},
+{
+"title": "Semana 2",
+"start": 17,
+"end": 26,
+"week": 2
+},
+{
+"title": "Semana 3",
+"start": 32,
+"end": 40,
+"week": 3
+},
+{
+"title": "Semana 4",
+"start": 46,
+"end": 54,
+"week": 4
+},
+{
+"title": "Semana 5",
+"start": 61,
+"end": 70,
+"week": 5
+},
+{
+"title": "Semana 6",
+"start": 77,
+"end": 84,
+"week": 6
+},
+{
+"title": "Semana 7",
+"start": 91,
+"end": 97,
+"week": 7
+},
+{
+"title": "Semana 8",
+"start": 107,
+"end": 113,
+"week": 8
+},
+{
+"title": "Semana 9",
+"start": 123,
+"end": 130,
+"week": 9
+},
+{
+"title": "Semana 10",
+"start": 138,
+"end": 146,
+"week": 10
+},
+{
+"title": "Semana 11",
+"start": 154,
+"end": 160,
+"week": 11
+},
+{
+"title": "Semana 12",
+"start": 172,
+"end": 183,
+"week": 12
+},
+{
+"title": "Semana 13",
+"start": 192,
+"end": 203,
+"week": 13
+},
+{
+"title": "Semana 14",
+"start": 214,
+"end": 221,
+"week": 14
+},
+{
+"title": "Semana 15",
+"start": 232,
+"end": 240,
+"week": 15
+},
+{
+"title": "Semana 16",
+"start": 252,
+"end": 260,
+"week": 16
+}
+]
+},
+{
+"title": "Consolidar",
+"color": "#2E9E4F",
+"items": [
+{
+"title": "Semana 1",
+"start": 11,
+"end": 12,
+"week": 1
+},
+{
+"title": "Semana 2",
+"start": 27,
+"end": 28,
+"week": 2
+},
+{
+"title": "Semana 3",
+"start": 41,
+"end": 42,
+"week": 3
+},
+{
+"title": "Semana 4",
+"start": 55,
+"end": 56,
+"week": 4
+},
+{
+"title": "Semana 5",
+"start": 71,
+"end": 72,
+"week": 5
+},
+{
+"title": "Semana 6",
+"start": 85,
+"end": 86,
+"week": 6
+},
+{
+"title": "Semana 7",
+"start": 98,
+"end": 103,
+"week": 7
+},
+{
+"title": "Semana 8",
+"start": 114,
+"end": 119,
+"week": 8
+},
+{
+"title": "Semana 9",
+"start": 131,
+"end": 134,
+"week": 9
+},
+{
+"title": "Semana 10",
+"start": 147,
+"end": 149,
+"week": 10
+},
+{
+"title": "Semana 11",
+"start": 161,
+"end": 167,
+"week": 11
+},
+{
+"title": "Semana 12",
+"start": 184,
+"end": 187,
+"week": 12
+},
+{
+"title": "Semana 13",
+"start": 204,
+"end": 209,
+"week": 13
+},
+{
+"title": "Semana 14",
+"start": 222,
+"end": 226,
+"week": 14
+},
+{
+"title": "Semana 15",
+"start": 241,
+"end": 245,
+"week": 15
+},
+{
+"title": "Semana 16",
+"start": 261,
+"end": 264,
+"week": 16
+}
+]
+},
+{
+"title": "Discipular",
+"color": "#1E6FD9",
+"items": [
+{
+"title": "Semana 1",
+"start": 13,
+"end": 16,
+"week": 1
+},
+{
+"title": "Semana 2",
+"start": 29,
+"end": 31,
+"week": 2
+},
+{
+"title": "Semana 3",
+"start": 43,
+"end": 45,
+"week": 3
+},
+{
+"title": "Semana 4",
+"start": 57,
+"end": 60,
+"week": 4
+},
+{
+"title": "Semana 5",
+"start": 73,
+"end": 76,
+"week": 5
+},
+{
+"title": "Semana 6",
+"start": 87,
+"end": 90,
+"week": 6
+},
+{
+"title": "Semana 7",
+"start": 104,
+"end": 106,
+"week": 7
+},
+{
+"title": "Semana 8",
+"start": 120,
+"end": 122,
+"week": 8
+},
+{
+"title": "Semana 9",
+"start": 135,
+"end": 137,
+"week": 9
+},
+{
+"title": "Semana 10",
+"start": 150,
+"end": 153,
+"week": 10
+},
+{
+"title": "Semana 11",
+"start": 168,
+"end": 171,
+"week": 11
+},
+{
+"title": "Semana 12",
+"start": 188,
+"end": 191,
+"week": 12
+},
+{
+"title": "Semana 13",
+"start": 210,
+"end": 213,
+"week": 13
+},
+{
+"title": "Semana 14",
+"start": 227,
+"end": 231,
+"week": 14
+},
+{
+"title": "Semana 15",
+"start": 246,
+"end": 251,
+"week": 15
+},
+{
+"title": "Semana 16",
+"start": 265,
+"end": 267,
+"week": 16
+}
+]
+}
+],
+"weeks": 16
+},
+"mep": {
+"title": "MEP y Planeación",
+"pages": 72,
+"groups": [
+{
+"title": "Introducción y reuniones",
+"color": "#6B7280",
+"items": [
+{
+"title": "Portada, bienvenida, sistema y reuniones",
+"start": 1,
+"end": 11
+}
+]
+},
+{
+"title": "Temas de la 1 a la 59",
+"color": "#1E6FD9",
+"items": [
+{
+"title": "1. La Misión de nuestra Iglesia",
+"start": 12,
+"end": 12
+},
+{
+"title": "2. El precio del Crecimiento",
+"start": 13,
+"end": 13
+},
+{
+"title": "3. RCM Un proceso que trae multiplicación",
+"start": 14,
+"end": 14
+},
+{
+"title": "4. 3 Fases del Proceso de Discipulado en el Sistema Célula",
+"start": 15,
+"end": 15
+},
+{
+"title": "5. La Fase GANAR",
+"start": 16,
+"end": 16
+},
+{
+"title": "6. La Fase CONSOLIDAR",
+"start": 17,
+"end": 17
+},
+{
+"title": "7. La Fase DISCIPULAR",
+"start": 18,
+"end": 18
+},
+{
+"title": "8. La Supervisión del Proceso",
+"start": 19,
+"end": 19
+},
+{
+"title": "9. Entrenamiento en el Sistema Célula",
+"start": 20,
+"end": 20
+},
+{
+"title": "10. La importancia de las metas en el Sistema Célula",
+"start": 21,
+"end": 21
+},
+{
+"title": "11. El principio 4-3-2",
+"start": 22,
+"end": 22
+},
+{
+"title": "12. ¿Cómo funciona una célula?",
+"start": 23,
+"end": 23
+},
+{
+"title": "13. El líder de Célula",
+"start": 24,
+"end": 24
+},
+{
+"title": "14. La responsabilidad de un líder",
+"start": 25,
+"end": 25
+},
+{
+"title": "15. Líder organiza tu célula",
+"start": 26,
+"end": 26
+},
+{
+"title": "16. MEP: Ministración, Evaluación y Proyección.",
+"start": 27,
+"end": 27
+},
+{
+"title": "17. La Reunión de Planeación",
+"start": 28,
+"end": 28
+},
+{
+"title": "18. La Reunión de Alcance",
+"start": 29,
+"end": 29
+},
+{
+"title": "19. Amigos en la Reunión de Alcance",
+"start": 30,
+"end": 30
+},
+{
+"title": "20. Enseñanza en las reuniones del Sistema Célula",
+"start": 31,
+"end": 31
+},
+{
+"title": "21. Ministración en las reuniones del Sistema Célula",
+"start": 32,
+"end": 32
+},
+{
+"title": "22. Los Milagros en la Célula",
+"start": 33,
+"end": 33
+},
+{
+"title": "23. Plantados para producir",
+"start": 34,
+"end": 34
+},
+{
+"title": "24. Cuidando la Cosecha",
+"start": 35,
+"end": 35
+},
+{
+"title": "25. La decisión de entregarle la vida a Dios",
+"start": 36,
+"end": 36
+},
+{
+"title": "26. El gozo de la Cosecha",
+"start": 37,
+"end": 37
+},
+{
+"title": "27. Los frutos de la Célula",
+"start": 38,
+"end": 38
+},
+{
+"title": "28. Multiplicación Celular",
+"start": 39,
+"end": 39
+},
+{
+"title": "29. Dios respalda tu célula",
+"start": 40,
+"end": 40
+},
+{
+"title": "30. El Espíritu Santo aviva tu célula",
+"start": 41,
+"end": 41
+},
+{
+"title": "31. La Visión de un Líder de Célula",
+"start": 42,
+"end": 42
+},
+{
+"title": "32. La Pasión de un Líder de Célula",
+"start": 43,
+"end": 43
+},
+{
+"title": "33. La Inspiración de un Líder",
+"start": 44,
+"end": 44
+},
+{
+"title": "34. Promesas de Dios para el Líder",
+"start": 45,
+"end": 45
+},
+{
+"title": "35. Los desafíos de tu liderazgo",
+"start": 46,
+"end": 46
+},
+{
+"title": "36. La Disciplina de un líder",
+"start": 47,
+"end": 47
+},
+{
+"title": "37. La perseverancia de un líder",
+"start": 48,
+"end": 48
+},
+{
+"title": "38. La espiritualidad de un líder",
+"start": 49,
+"end": 49
+},
+{
+"title": "39. La agenda de un líder",
+"start": 50,
+"end": 50
+},
+{
+"title": "40. Renovación interna del líder",
+"start": 51,
+"end": 51
+},
+{
+"title": "41. La lealtad de un líder",
+"start": 52,
+"end": 52
+},
+{
+"title": "42. La atención del líder a sus colaboradores",
+"start": 53,
+"end": 53
+},
+{
+"title": "43. La influencia de un líder",
+"start": 54,
+"end": 54
+},
+{
+"title": "44. Líder, inspira a tus colaboradores",
+"start": 55,
+"end": 55
+},
+{
+"title": "45. Líder, planea los éxitos en equipo",
+"start": 56,
+"end": 56
+},
+{
+"title": "46. Trabajo en equipo",
+"start": 57,
+"end": 57
+},
+{
+"title": "47. Koinonía",
+"start": 58,
+"end": 58
+},
+{
+"title": "48. Líder, supervisa los procedimientpos",
+"start": 59,
+"end": 59
+},
+{
+"title": "49. Líder multiplicando líderes",
+"start": 60,
+"end": 60
+},
+{
+"title": "50. Colaboración es éxito en la Misión",
+"start": 61,
+"end": 61
+},
+{
+"title": "51. Distractores del enfoque",
+"start": 62,
+"end": 62
+},
+{
+"title": "52. Salud emocional",
+"start": 63,
+"end": 63
+},
+{
+"title": "53. Renueva tus fuerzas en Dios",
+"start": 64,
+"end": 64
+},
+{
+"title": "54. ¡Vuelve a intentarlo!",
+"start": 65,
+"end": 65
+},
+{
+"title": "55. ¡Da lo mejor de ti!",
+"start": 66,
+"end": 66
+},
+{
+"title": "56. La tierra de los sueños",
+"start": 67,
+"end": 67
+},
+{
+"title": "57. Una comunidad llena de oportunidades",
+"start": 68,
+"end": 68
+},
+{
+"title": "58. Sal de la cueva",
+"start": 69,
+"end": 69
+},
+{
+"title": "59. ¡Sigue caminando, el triunfo te espera!",
+"start": 70,
+"end": 70
+}
+]
+},
+{
+"title": "Contraportada",
+"color": "#6B7280",
+"items": [
+{
+"title": "Contraportada",
+"start": 71,
+"end": 72
+}
+]
+}
+]
+},
+"anuario": {
+"title": "Anuario",
+"pages": 64,
+"groups": [
+{
+"title": "Portada e introducción",
+"color": "#6B7280",
+"items": [
+{
+"title": "Portada, bienvenida e índice",
+"start": 1,
+"end": 6
+}
+]
+},
+{
+"title": "Énfasis Pastoral",
+"color": "#1E6FD9",
+"items": [
+{
+"title": "Pág. 8 · El sacerdocio es para todos",
+"start": 8,
+"end": 8
+},
+{
+"title": "Pág. 9 · La Iglesia Comisionada",
+"start": 9,
+"end": 9
+},
+{
+"title": "Pág. 10 · La ley del Crecimiento",
+"start": 10,
+"end": 10
+},
+{
+"title": "Pág. 11 · El liderazgo es la Clave",
+"start": 11,
+"end": 11
+},
+{
+"title": "Pág. 12 · 4 Características del Discipulado",
+"start": 12,
+"end": 12
+},
+{
+"title": "Pág. 13 · Crecimiento personal",
+"start": 13,
+"end": 13
+},
+{
+"title": "Pág. 14 · La oración de Jabes",
+"start": 14,
+"end": 14
+},
+{
+"title": "Pág. 15 · ¡Oh, si en verdad me bendijeras!",
+"start": 15,
+"end": 15
+},
+{
+"title": "Pág. 16 · ¡Oh, si ... ensancharas mi territorio!",
+"start": 16,
+"end": 16
+},
+{
+"title": "Pág. 17 · ¡Oh, si tu mano estuviera conmigo!",
+"start": 17,
+"end": 17
+},
+{
+"title": "Pág. 18 · ¡Oh, si ... me guardaras del mal!",
+"start": 18,
+"end": 18
+},
+{
+"title": "Pág. 19 · La atención que el líder brinda",
+"start": 19,
+"end": 19
+}
+]
+},
+{
+"title": "Énfasis Administrativo",
+"color": "#2E9E4F",
+"items": [
+{
+"title": "Pág. 21 · La ley de la Siembra",
+"start": 21,
+"end": 21
+},
+{
+"title": "Pág. 22 · Principios de la Siembra",
+"start": 22,
+"end": 22
+},
+{
+"title": "Pág. 23 · El valor del dinero",
+"start": 23,
+"end": 23
+},
+{
+"title": "Pág. 24 · ¡Lo primero, es lo primero!",
+"start": 24,
+"end": 24
+},
+{
+"title": "Pág. 25 · ¿Qué es lo primero que pide Dios?",
+"start": 25,
+"end": 25
+},
+{
+"title": "Pág. 26 · Abriendo los cielos",
+"start": 26,
+"end": 26
+},
+{
+"title": "Pág. 27 · La bendición del Diezmo",
+"start": 27,
+"end": 27
+},
+{
+"title": "Pág. 28 · Pactando con Dios",
+"start": 28,
+"end": 28
+},
+{
+"title": "Pág. 29 · Pactando con el Dios de Abraham, Isaac y Jacob",
+"start": 29,
+"end": 29
+},
+{
+"title": "Pág. 30 · La ley de la reciprocidad",
+"start": 30,
+"end": 30
+},
+{
+"title": "Pág. 31 · El tiempo de Cosecha ha llegado",
+"start": 31,
+"end": 31
+},
+{
+"title": "Pág. 32 · La mejor tierra para sembrar",
+"start": 32,
+"end": 32
+},
+{
+"title": "Pág. 33 · Separa y guarda tu semilla",
+"start": 33,
+"end": 33
+},
+{
+"title": "Pág. 34 · La prosperidad es una consecuencia",
+"start": 34,
+"end": 34
+}
+]
+},
+{
+"title": "Énfasis Misionológico",
+"color": "#E07A1F",
+"items": [
+{
+"title": "Pág. 36 · Antecedentes Bíblicos de Células",
+"start": 36,
+"end": 36
+},
+{
+"title": "Pág. 37 · El nacimiento de Visión",
+"start": 37,
+"end": 37
+},
+{
+"title": "Pág. 38 · ,Que hacer con visión que Dios te ha dado?",
+"start": 38,
+"end": 38
+},
+{
+"title": "Pág. 39 · JESÚS ..",
+"start": 39,
+"end": 39
+},
+{
+"title": "Pág. 40 · La visión de Dios para su Iglesia",
+"start": 40,
+"end": 40
+},
+{
+"title": "Pág. 41 · JEsúe ..",
+"start": 41,
+"end": 41
+},
+{
+"title": "Pág. 42 · El reto que llena el corazón de Dios",
+"start": 42,
+"end": 42
+},
+{
+"title": "Pág. 43 · . .",
+"start": 43,
+"end": 43
+},
+{
+"title": "Pág. 44 · Características de Visión",
+"start": 44,
+"end": 44
+},
+{
+"title": "Pág. 45 · ----- ---",
+"start": 45,
+"end": 45
+},
+{
+"title": "Pág. 46 · La Visión alimentada por",
+"start": 46,
+"end": 46
+},
+{
+"title": "Pág. 47 · Comprometidos con Visión",
+"start": 47,
+"end": 47
+},
+{
+"title": "Pág. 48 · Transmitir Visión de las Células",
+"start": 48,
+"end": 48
+},
+{
+"title": "Pág. 49 · Crecimiento sin límites",
+"start": 49,
+"end": 49
+},
+{
+"title": "Pág. 50 · ¿Dios quiere que la Iglesia crezca?",
+"start": 50,
+"end": 50
+},
+{
+"title": "Pág. 51 · Lo que hay detrás de los números",
+"start": 51,
+"end": 51
+},
+{
+"title": "Pág. 52 · El Milagro de la Multiplicación",
+"start": 52,
+"end": 52
+},
+{
+"title": "Pág. 53 · Principios de Multiplicación",
+"start": 53,
+"end": 53
+},
+{
+"title": "Pág. 54 · Multiplicación adecuada y eficaz",
+"start": 54,
+"end": 54
+},
+{
+"title": "Pág. 55 · Bendiciones de Multiplicar Células",
+"start": 55,
+"end": 55
+},
+{
+"title": "Pág. 56 · Un liderazgo de éxito",
+"start": 56,
+"end": 56
+},
+{
+"title": "Pág. 57 · Supervisemos Multiplicación",
+"start": 57,
+"end": 57
+},
+{
+"title": "Pág. 58 · Cómo tener éxito en tu célula",
+"start": 58,
+"end": 58
+},
+{
+"title": "Pág. 59 · V. COMO RESOLVER ESTOS PELIGROS. Supervisar las reuniones. Mediante supervisión ",
+"start": 59,
+"end": 59
+},
+{
+"title": "Pág. 60 · El poder del líder",
+"start": 60,
+"end": 60
+},
+{
+"title": "Pág. 61 · ¿DÓNDE RADICA EL PODER? En el dar. Si alguien no tiene que dar no puede ser líde",
+"start": 61,
+"end": 61
+}
+]
+}
+]
+},
+"padres": {
+"title": "Manual del Padre Espiritual",
+"pages": 33,
+"groups": [
+{
+"title": "Portada, índice y presentación",
+"color": "#1F4E79",
+"items": [
+{
+"title": "Portada e índice",
+"start": 1,
+"end": 2
+},
+{
+"title": "Presentación",
+"start": 3,
+"end": 3
+}
+]
+},
+{
+"title": "Capítulo 1 · Paternidad espiritual",
+"color": "#1E6FD9",
+"items": [
+{
+"title": "Lecciones 1 a 7",
+"start": 4,
+"end": 12
+}
+]
+},
+{
+"title": "Capítulo 2 · Función del padre espiritual",
+"color": "#2E9E4F",
+"items": [
+{
+"title": "Lecciones 1 a 5",
+"start": 13,
+"end": 17
+}
+]
+},
+{
+"title": "Capítulo 3 · El padre espiritual y los procesos",
+"color": "#E07A1F",
+"items": [
+{
+"title": "Lecciones 1 a 4",
+"start": 18,
+"end": 22
+}
+]
+},
+{
+"title": "Capítulo 4 · Visita personalizada y controles",
+"color": "#8E44AD",
+"items": [
+{
+"title": "Lecciones 1 y 2",
+"start": 23,
+"end": 27
+}
+]
+},
+{
+"title": "Capítulo 5 · La consolidación",
+"color": "#C0392B",
+"items": [
+{
+"title": "Temas 1 a 3",
+"start": 28,
+"end": 33
+}
+]
+}
+]
+},
+"adn1": {
+"title": "1 · El ADN de la Visión",
+"pages": 20,
+"groups": []
+},
+"adn2": {
+"title": "2 · Proceso de Discipulado",
+"pages": 19,
+"groups": []
+},
+"adn3": {
+"title": "3 · Reuniones para Discipular",
+"pages": 17,
+"groups": []
+},
+"adn4": {
+"title": "4 · Controles del Líder Celular",
+"pages": 24,
+"groups": []
+},
+"adn5": {
+"title": "5 · Perfil del Líder",
+"pages": 18,
+"groups": []
+},
+"adn": {
+"title": "Taller El ADN de la Visión",
+"groups": [
+{
+"title": "Plenaria 1 · El ADN de la Visión",
+"color": "#2540C8",
+"items": [
+{
+"title": "Ver láminas (1 a 20)",
+"start": 1,
+"end": 20,
+"doc": "adn1"
+}
+]
+},
+{
+"title": "Plenaria 2 · Proceso de Discipulado",
+"color": "#2540C8",
+"items": [
+{
+"title": "Ver láminas (1 a 19)",
+"start": 1,
+"end": 19,
+"doc": "adn2"
+}
+]
+},
+{
+"title": "Plenaria 3 · Reuniones para Discipular",
+"color": "#2540C8",
+"items": [
+{
+"title": "Ver láminas (1 a 17)",
+"start": 1,
+"end": 17,
+"doc": "adn3"
+}
+]
+},
+{
+"title": "Plenaria 4 · Controles del Líder Celular",
+"color": "#2540C8",
+"items": [
+{
+"title": "Ver láminas (1 a 24)",
+"start": 1,
+"end": 24,
+"doc": "adn4"
+}
+]
+},
+{
+"title": "Plenaria 5 · Perfil del Líder",
+"color": "#2540C8",
+"items": [
+{
+"title": "Ver láminas (1 a 18)",
+"start": 1,
+"end": 18,
+"doc": "adn5"
+}
+]
+}
+],
+"pages": 0
+}
+}
