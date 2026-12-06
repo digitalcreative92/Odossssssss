@@ -19,6 +19,58 @@ jobs:
           gradle-version: '8.7'
       - name: Mostrar archivos subidos
         run: find . -type f -not -path "./.git/*" | sort | head -150
+      - name: Acomodar archivos mal ubicados
+        run: |
+          mover() {
+            dest="$1"
+            if [ ! -f "$dest" ]; then
+              b=$(basename "$dest")
+              found=$(find . -type f -iname "$b" -not -path "./.git/*" | head -1)
+              if [ -n "$found" ]; then
+                mkdir -p "$(dirname "$dest")"
+                mv "$found" "$dest"
+                echo "Movido: $found -> $dest"
+              fi
+            fi
+          }
+          for f in \
+            app/src/main/AndroidManifest.xml \
+            app/src/main/assets/content.json \
+            app/src/main/assets/forms.json \
+            app/src/main/assets/forms/bautismo.webp \
+            app/src/main/assets/forms/boleta.webp \
+            app/src/main/assets/forms/levantate.webp \
+            app/src/main/assets/forms/restauracion.webp \
+            app/src/main/assets/forms/separador.webp \
+            app/src/main/assets/img/iglesia.png \
+            app/src/main/assets/img/logo.png \
+            app/src/main/assets/packs/adn1.pak \
+            app/src/main/assets/packs/adn2.pak \
+            app/src/main/assets/packs/adn3.pak \
+            app/src/main/assets/packs/adn4.pak \
+            app/src/main/assets/packs/adn5.pak \
+            app/src/main/assets/packs/anuario.pak \
+            app/src/main/assets/packs/anuario_2.pak \
+            app/src/main/assets/packs/icons.pak \
+            app/src/main/assets/packs/manual.pak \
+            app/src/main/assets/packs/manual_2.pak \
+            app/src/main/assets/packs/manual_3.pak \
+            app/src/main/assets/packs/manual_4.pak \
+            app/src/main/assets/packs/mep.pak \
+            app/src/main/assets/packs/padres.pak \
+            app/src/main/java/com/odos/discipulado/Codes.java \
+            app/src/main/java/com/odos/discipulado/Files.java \
+            app/src/main/java/com/odos/discipulado/FormModel.java \
+            app/src/main/java/com/odos/discipulado/FormView.java \
+            app/src/main/java/com/odos/discipulado/MainActivity.java \
+            app/src/main/java/com/odos/discipulado/Pak.java \
+            app/src/main/java/com/odos/discipulado/Store.java \
+            app/src/main/java/com/odos/discipulado/Theme.java \
+            app/src/main/java/com/odos/discipulado/ZoomView.java \
+            app/src/main/res/xml/file_paths.xml \
+            ; do
+            mover "$f"
+          done
       - name: Crear AndroidManifest si falta
         run: |
           if [ ! -f app/src/main/AndroidManifest.xml ]; then
