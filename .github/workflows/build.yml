@@ -107,6 +107,23 @@ jobs:
           </manifest>
           EOF
           fi
+      - name: Crear icono si falta
+        run: |
+          if ! ls app/src/main/res/mipmap-*/ic_launcher.png >/dev/null 2>&1; then
+            echo "Faltan los iconos mipmap, se crea un icono automaticamente"
+            mkdir -p app/src/main/res/mipmap-anydpi
+            cat > app/src/main/res/mipmap-anydpi/ic_launcher.xml <<'XML'
+          <vector xmlns:android="http://schemas.android.com/apk/res/android"
+              android:width="108dp"
+              android:height="108dp"
+              android:viewportWidth="108"
+              android:viewportHeight="108">
+              <path android:fillColor="#2540C8" android:pathData="M0,0h108v108h-108z" />
+              <path android:fillColor="#FFFFFF" android:pathData="M54,24a30,30 0 1,0 0.01,0z" />
+              <path android:fillColor="#2540C8" android:pathData="M54,38a16,16 0 1,0 0.01,0z" />
+          </vector>
+          XML
+          fi
       - name: Verificar archivos del proyecto
         run: |
           for f in settings.gradle build.gradle app/build.gradle app/src/main/AndroidManifest.xml app/src/main/java/com/odos/discipulado/MainActivity.java app/src/main/res/xml/file_paths.xml app/src/main/assets/content.json; do
