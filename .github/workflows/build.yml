@@ -17,9 +17,47 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
+      - name: Mostrar archivos subidos
+        run: find . -type f -not -path "./.git/*" | sort | head -150
+      - name: Crear AndroidManifest si falta
+        run: |
+          if [ ! -f app/src/main/AndroidManifest.xml ]; then
+            echo "Falta AndroidManifest.xml en su ruta, se crea automaticamente"
+            mkdir -p app/src/main
+            cat > app/src/main/AndroidManifest.xml <<'EOF'
+          <?xml version="1.0" encoding="utf-8"?>
+          <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+              <application
+                  android:allowBackup="false"
+                  android:icon="@mipmap/ic_launcher"
+                  android:label="ODOS Discipulado"
+                  android:theme="@android:style/Theme.Material.Light.NoActionBar">
+                  <activity
+                      android:name=".MainActivity"
+                      android:exported="true"
+                      android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
+                      android:windowSoftInputMode="adjustResize">
+                      <intent-filter>
+                          <action android:name="android.intent.action.MAIN" />
+                          <category android:name="android.intent.category.LAUNCHER" />
+                      </intent-filter>
+                  </activity>
+                  <provider
+                      android:name="androidx.core.content.FileProvider"
+                      android:authorities="com.odos.discipulado.files"
+                      android:exported="false"
+                      android:grantUriPermissions="true">
+                      <meta-data
+                          android:name="android.support.FILE_PROVIDER_PATHS"
+                          android:resource="@xml/file_paths" />
+                  </provider>
+              </application>
+          </manifest>
+          EOF
+          fi
       - name: Verificar archivos del proyecto
         run: |
-          for f in settings.gradle build.gradle app/build.gradle app/src/main/AndroidManifest.xml app/src/main/java/com/odos/discipulado/MainActivity.java; do
+          for f in settings.gradle build.gradle app/build.gradle app/src/main/AndroidManifest.xml app/src/main/java/com/odos/discipulado/MainActivity.java app/src/main/res/xml/file_paths.xml app/src/main/assets/content.json; do
             if [ ! -f "$f" ]; then echo "FALTA EL ARCHIVO: $f"; exit 1; fi
           done
           echo "Archivos principales OK"
